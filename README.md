@@ -1,4 +1,4 @@
-#Topics used :
+Topics used :
 
 - arduino
 - c-programming
